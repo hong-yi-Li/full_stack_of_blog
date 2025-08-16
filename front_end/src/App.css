@@ -1,0 +1,127 @@
+/* CSS for big div */
+.big.div {
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px;
+  background-color: #c2c1c1;
+}
+
+header {
+  background-color: #534e4e;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.text {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+
+.btn1, .btn2 {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+.btn1:hover, .btn2:hover {
+  background-color: white;
+  color: black;
+  border: 1px solid #4CAF50;
+}
+
+.sidebar {
+  width: 25%;
+  background-color: #fafafa;
+  padding: 10px;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar h3 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.followed-user {
+  margin-bottom: 20px;
+}
+
+.img {
+  max-width: 100px;
+  max-height: 100px;
+}
+
+.mainContent {
+  width: 75%;
+  padding: 20px;
+}
+
+.search, .postArticle {
+  margin-bottom: 20px;
+}
+
+.posts {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.posts td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.posts tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Navbar styling */
+.navbar {
+  width: 100%;
+  background-color: #333;
+  padding: 10px;
+}
+
+.navbar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navlink {
+  margin-right: 20px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #ffcc00;
+}
+
+
+
+
+
+
+
